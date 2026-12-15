@@ -1,0 +1,9 @@
+project: savantenvs/dusklight
+target: fuzz_mod_bundle
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_mod_bundle/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mod_bundle
+    libfuzzer: true
+    timeout: 10

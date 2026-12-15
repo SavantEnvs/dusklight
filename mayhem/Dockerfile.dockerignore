@@ -1,0 +1,8 @@
+mayhem/build/
+fuzz_load_wav
+fuzz_load_wav-standalone
+ctrf-report.json
+fuzz_mod_bundle
+fuzz_mod_bundle-standalone
+fuzz_read_artifact
+fuzz_read_artifact-standalone
